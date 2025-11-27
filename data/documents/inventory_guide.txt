@@ -1,0 +1,15 @@
+Inventory Management Guidelines 2024
+
+Stock Classifications:
+- Green: 30-60 days supply (optimal)
+- Yellow: 15-30 days or >90 days (warning)
+- Red: <15 days or >120 days (critical)
+
+Reorder Rules:
+- A-class items: Reorder at 14 days
+- B-class items: Reorder at 21 days
+- C-class items: Reorder at 30 days
+
+Loss Prevention:
+- Daily cycle counts for high-value items
+- Shrinkage threshold: 1.5% max

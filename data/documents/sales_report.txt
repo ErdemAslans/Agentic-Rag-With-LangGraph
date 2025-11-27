@@ -1,0 +1,14 @@
+Q3 2024 Sales Report - Retail Analytics
+
+Total revenue: $4.2M (15% YoY increase)
+Top categories: Electronics (32%), Apparel (28%), Home (18%)
+
+Regional Performance:
+- Istanbul: $1.8M (43% of total)
+- Ankara: $980K (23%)
+- Izmir: $720K (17%)
+
+Key Insights:
+- Mobile electronics grew 45%
+- Inventory turnover improved from 4.2 to 5.1
+- Average order value: $85 (up from $72)
